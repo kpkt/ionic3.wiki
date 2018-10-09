@@ -2,7 +2,7 @@ Welcome to the Ionic Framework!
 
 ![Ionic](https://github.com/kpkt/ionic3/blob/master/img1.PNG)
 
-Wiki ini akan memperkenalkan IONIC FRAMEWORK secara asas:
+Wiki ini akan memperkenalkan [IONIC FRAMEWORK](https://ionicframework.com) secara asas:
 * membina persekitaran pembangunan Ionic
 * membangunkan aplikasi pertama menggunakan Ionic 
 * struktur folder dan fail Ionic
