@@ -27,3 +27,5 @@ $ ionic serve
 ```
 
 ### Code Editor
+1. Brackets Download link: http://brackets.io/
+2. Sublime Text Download Link : https://www.sublimetext.com/3
