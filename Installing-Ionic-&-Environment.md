@@ -28,5 +28,5 @@ $ ionic serve
 
 ### Code Editor
 1. Visual Studio Code Download link: https://code.visualstudio.com/
-1. Brackets Download link: http://brackets.io/
-2. Sublime Text Download Link : https://www.sublimetext.com/3
+2. Brackets Download link: http://brackets.io/
+3. Sublime Text Download Link : https://www.sublimetext.com/3
