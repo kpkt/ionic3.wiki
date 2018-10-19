@@ -25,3 +25,4 @@ Accept the license and let the packages install.
 
 ## Gradle
 If you install the Android SDK without ANdroid Studio you have to install Gradle seperatly. Download Gradle from the [offical Gradle website](https://gradle.org/) 
+Manual Install for windows https://gradle.org/install/#manually
