@@ -13,7 +13,7 @@ We’ll need to download and install the Java JDK from [their website](http://ww
 ## Android SDK
 Download Android Studio and go through the installer and set up the IDE. It should print out a location for where the Android SDK gets installed. Copy this down for future use.
 
-If you don’t want to download Android Studio you can just download the Android SDK files for [Windows here](https://developer.android.com/studio/index.html#downloads)
+If you don’t want to download Android Studio you can just download the Android SDK files for [Windows here (Command line tools only)](https://developer.android.com/studio/index.html#downloads)
 
 Next, inside the new **`SDK`** location, we’ll run **`tools/android`** to open the Android SDK Manager. We’ll want to install:
 
