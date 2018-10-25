@@ -2,15 +2,21 @@
 
 ![Ionic](https://github.com/kpkt/ionic3/blob/master/img1.PNG)
 
-Wiki ini akan memperkenalkan [IONIC FRAMEWORK](https://ionicframework.com) secara asas:
-* membina persekitaran pembangunan Ionic
-* membangunkan aplikasi pertama menggunakan Ionic 
-* struktur folder dan fail Ionic
+# What is Ionic Framework?
 
-Akhir sekali, kita juga akan melihat bagaimana Angular digunakan pada Ionic, bagaimana fail angula berfungsi pada Ionic. Dan sudah tentu kita akan menggunakan aplikasi pada peranti iOS dan Android!
+Ionic framework is free and open source. It allows you to build mobile apps easily using web technologies. The good news is: if you can manage to create websites, then you know how to build mobile apps. Ionic Framework offers the best web and native app components for building highly interactive, native and progressive web apps.
+
+You can think of Ionic as the front-end UI framework that handles all of the look and feel and UI interactions your app needs in order to be compelling. It's like a kind of "Bootstrap for Native" but with all the support for a broad range of common native mobile components, slick animations, and incredible design.
+
+Also, it allows developers to design apps for every app store and mobile web, using a unique base code. 
+
+# Prerequisites
+
+Since Ionic is built on top of Angular and Apache Cordova, you will need to have basic knowledge about these technologies. You also need to be familiar with HTML, CSS and JavaScript, if you want to understand all the information provided.
 
 
-## Apa itu Ionic?
-Ionic adalah satu _framework_ yang membolehkan pengguna membangunkan aplikasi mudah alih menggunakan teknologi HTML, CSS and Javascript. Aplikasi yang dihasilkan menggunakan Ionic dijalankan didalam paparan web, tetapi pengguna tidak melihat menu nafigasi seperti di dalam web.
+# Overview
 
-Disebalik ionic, [Cordova](https://cordova.apache.org/) adalah platform yang memproses ionic untuk dijalankan pada iOS dan Android.
+Ionic is a front-end HTML framework built on top of Angular and Cordova. As per their official document, the definition of this Ionic Open Source Framework is as follows −
+
+Ionic is an HTML5 Mobile App Development Framework targeted at building hybrid mobile apps. Think of Ionic as the front-end UI framework that handles all the look and feel and UI interactions your app needs to be compelling. Kind of like "Bootstrap for Native", but with the support for a broad range of common native mobile components, slick animations and a beautiful design.
