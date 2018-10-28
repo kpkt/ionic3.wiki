@@ -1,7 +1,7 @@
 # Ionic Tutorial 1 : Warming Up
 **What are we going to build?**
 
-There's so many Accordion List used by the web and mobile application for simplified looks of their list. Some framework makes Accordion feature as their basic widget but in Ionic 3 you will not find it as a widget. In this case, we will try to make Accordion list by our own way using new tags style of Angular. So, don't waste your time let's started.
+We will try to make ionic list as **ion-list** by our own way using new tags style of Angular. So, don't waste your time let's started.
 
 ## 1. Create New Ionic 3 Project
 As usual, we always start a tutorial by creating a new project. Before we started the new project, make sure you have update your Ionic and Cordova to the latest version.
@@ -14,7 +14,7 @@ sudo npm install -g cordova
 Now, go to your projects or examples folders then start the new blank project by this command.
 
 ```bash
-ionic start IonicAccordion blank
+ionic start IonicList blank
 ```
 
 ## 2. Create a List of Objects
@@ -47,4 +47,29 @@ export class HomePage {
 }
 ```
 
+Next, open and edit "**src/pages/home/home.html**" to apply this list of objects to the view. Replace all default text inside "content" tag with "ion-list" and put loops of an array inside "**ion-item**".
 
+```html
+<ion-header>
+  <ion-navbar>
+    <ion-title>
+      Ionic 3 Accordion
+    </ion-title>
+  </ion-navbar>
+</ion-header>
+
+<ion-content padding>
+  <ion-list>
+    <ion-item *ngFor="let place of tourismLists" text-wrap>
+      {{place.name}}
+      <div>{{place.description}}</div>
+    </ion-item>
+  </ion-list>
+</ion-content>
+```
+
+Now, you can run this app in the browser by this command.
+
+```bash
+$ ionic serve -l
+```
